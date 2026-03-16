@@ -1,7 +1,7 @@
 ### Desarrollador FullStack | Especializado en Backend
 
 ## Acerca de mi:
-Soy desarrollador fullstack con enfoque en **Backend** y optimizo los flujos de trabajo con Docker.
+Soy desarrollador fullstack con enfoque en **Backend**, optimizando flujos de trabajo con Docker.
 
 --
 ### Stack Tecnológico
